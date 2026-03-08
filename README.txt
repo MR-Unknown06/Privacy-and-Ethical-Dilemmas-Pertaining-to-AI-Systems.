@@ -1,0 +1,2 @@
+"# Privacy-and-Ethical-Dilemmas-Pertaining-to-AI-Systems." 
+AI systems pose critical privacy and ethical dilemmas, including data breaches, unauthorized surveillance, algorithmic bias, and a lack of transparency, often violating user consent and privacy-by-design principles. Major ethical challenges include the potential for AI to cause harm, propagate discriminatory outcomes, threaten job security, and create deepfakes. 
